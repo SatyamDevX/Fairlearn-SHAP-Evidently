@@ -1,0 +1,3 @@
+ls
+ls
+git status
